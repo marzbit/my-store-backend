@@ -7,11 +7,7 @@ Also, it has an authentication using the Firebase service.
 
 ### Frontend (my-store)
 
-(https://github.com/mestri/my-store)
-
 ### Backend (my-store-backend)
-
-(https://github.com/mestri/my-store-backend)
 
 ## Stack
 
